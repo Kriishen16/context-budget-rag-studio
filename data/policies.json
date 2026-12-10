@@ -1,0 +1,37 @@
+﻿[
+  {
+    "doc_id": "POL-001",
+    "title": "Instant Cross-Border Transfer Limits",
+    "category": "Payments",
+    "priority": 1,
+    "content": "Standard verified personal accounts can send up to 50,000 MYR equivalent per rolling 24-hour window via instant rails. Transfers exceeding 50,000 MYR automatically route through standard settlement rails taking 1 to 2 business days and require source-of-funds attestation."
+  },
+  {
+    "doc_id": "POL-002",
+    "title": "Account Freeze & Compliance Hold Escalation",
+    "category": "Risk & Compliance",
+    "priority": 1,
+    "content": "Automated velocity or sanctions screening triggers a temporary outbound hold while inbound funds remain unaffected. Standard document reviews complete within 24 hours; complex multi-jurisdiction reviews escalate to specialist analysts with an SLA of 3 business days. Users must never be informed of internal SAR filing status."
+  },
+  {
+    "doc_id": "POL-003",
+    "title": "Card Dispute & Chargeback Timelines",
+    "category": "Card Operations",
+    "priority": 2,
+    "content": "Unauthorized card transactions must be reported within 60 days of the statement date. Provisional credit is issued within 5 business days for eligible claims under 2,500 MYR once the card is frozen and a dispute attestation is submitted in-app."
+  },
+  {
+    "doc_id": "POL-004",
+    "title": "FX Fee Waiver & Multi-Currency Conversion",
+    "category": "Pricing",
+    "priority": 3,
+    "content": "Conversions between held multi-currency balances use the mid-market rate plus a transparent 0.35% variable fee. Weekend conversions executed between Friday 22:00 UTC and Sunday 22:00 UTC incur an additional 0.50% market-closure buffer."
+  },
+  {
+    "doc_id": "POL-005",
+    "title": "Enhanced KYC & Address Verification",
+    "category": "Onboarding",
+    "priority": 2,
+    "content": "If automated identity verification fails twice, users can upload a government photo ID alongside a utility bill or bank statement dated within the last 90 days. Expired documents or cropped corners are automatically rejected before manual queue assignment."
+  }
+]
